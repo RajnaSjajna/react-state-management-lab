@@ -57,7 +57,7 @@ button:focus-visible {
 @media (prefers-color-scheme: light) {
   :root {
     color: #0775d5;
-    background-color: #25d3dc;
+    background-color: #cde8ea;
   }
   a:hover {
     color: #747bff;
